@@ -4,3 +4,4 @@ Below are the main features:
 * pdf and doc resume parser
 * NLP Snippets
 * CV review
+* CV Templating
